@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ApiTesterApplication<APITester>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.APITester.ApiTesterApplication",
+            "projectName": "APITester",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
