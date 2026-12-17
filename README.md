@@ -161,4 +161,15 @@ npm run dev
 \- LinkedIn: https://www.linkedin.com/in/amankumar5606/
 
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Performance Results
+![Performance Results](screenshots/results.png)
+
+### Test History
+![Test History](screenshots/history.png)
+
 
